@@ -11,13 +11,13 @@
     ],
     "notes": "Demo. Replace CSV files with real portfolio holdings."
   },
-  "generated_at": "2026-12-08T22:16:20",
-  "last_price_date": "2026-12-08",
+  "generated_at": "2026-12-09T02:01:58",
+  "last_price_date": "2026-12-09",
   "portfolio": {
     "name": "Fladjellux Fund",
     "base_currency": "EUR",
-    "total_value_eur": 285201.1425600152,
-    "return_12m": -4.600565928544864,
+    "total_value_eur": 285208.4148276231,
+    "return_12m": -91.86204082813876,
     "counts": {
       "total_instruments": 10,
       "equity_etfs": 2,
@@ -43,17 +43,17 @@
         "purchase_amount_eur": 25000.0,
         "price": 354.04998779296875,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 47240.53281287519,
-        "return_12m": 36.94480560860818,
-        "return_6m": 24.69712272044864,
-        "return_1m": 3.6387284017982857,
-        "purchase_return": 88.96213125150076,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 47222.05543684958,
+        "return_12m": 37.25627739766182,
+        "return_6m": 29.428785587343988,
+        "return_1m": 3.598191776966342,
+        "purchase_return": 88.88822174739832,
         "data_status": "OK",
-        "weight": 16.563935329583863,
-        "contribution_6m": 4.0908154356830755,
-        "contribution_1m": 0.6027166192930685,
-        "purchase_contribution": 14.735629888318101
+        "weight": 16.557034428801856,
+        "contribution_6m": 4.872534161674823,
+        "contribution_1m": 0.5957538513266345,
+        "purchase_contribution": 14.717253477866478
       },
       {
         "instrument_id": "MSFT",
@@ -71,17 +71,17 @@
         "purchase_amount_eur": 24000.0,
         "price": 476.8800048828125,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 30717.74667836615,
-        "return_12m": 4.890983962974382,
-        "return_6m": 23.2745817407473,
-        "return_1m": -10.100273134720815,
-        "purchase_return": 27.990611159858968,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 30705.731924885615,
+        "return_12m": 4.647812527278061,
+        "return_6m": 25.83465672033427,
+        "return_1m": -10.13543596966322,
+        "purchase_return": 27.9405496870234,
         "data_status": "OK",
-        "weight": 10.77055526588649,
-        "contribution_6m": 2.506801689291114,
-        "contribution_1m": -1.0878554999805912,
-        "purchase_contribution": 3.014744244232001
+        "weight": 10.766068015014154,
+        "contribution_6m": 2.781376713956613,
+        "contribution_1m": -1.0911879301121516,
+        "purchase_contribution": 3.0080985830737634
       },
       {
         "instrument_id": "NVDA",
@@ -99,17 +99,17 @@
         "purchase_amount_eur": 18000.0,
         "price": 129.86000061035156,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 21509.489691337418,
-        "return_12m": -24.739579758338003,
-        "return_6m": -33.8256634022912,
-        "return_1m": -25.32618328335402,
-        "purchase_return": 19.497164951874545,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 21501.076599751,
+        "return_12m": -24.525218077284215,
+        "return_6m": -33.67493735682688,
+        "return_1m": -25.355390747973583,
+        "purchase_return": 19.450425554172224,
         "data_status": "OK",
-        "weight": 7.541866592210847,
-        "contribution_6m": -2.551086407731091,
-        "contribution_1m": -1.910066956129365,
-        "purchase_contribution": 1.4704501699336683
+        "weight": 7.538724484249884,
+        "contribution_6m": -2.538660747574919,
+        "contribution_1m": -1.9114730503947144,
+        "purchase_contribution": 1.4663139935431777
       },
       {
         "instrument_id": "BABA",
@@ -125,19 +125,19 @@
         "purchase_date": "2025-04-18",
         "quantity": 210.0,
         "purchase_amount_eur": 16500.0,
-        "price": 86.94999694824219,
-        "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 16802.39024026908,
-        "return_12m": -40.5613173573791,
-        "return_6m": -22.51137957542634,
-        "return_1m": -15.362583882266678,
-        "purchase_return": 1.8326681228429065,
+        "price": 86.44000244140625,
+        "latest_date": "2026-12-07",
+        "fx_to_eur": 0.9240800132719469,
+        "current_value_eur": 16774.27050668918,
+        "return_12m": -39.828858458951814,
+        "return_6m": -22.362574824427394,
+        "return_1m": -15.504229300453554,
+        "purchase_return": 1.6622454950859344,
         "data_status": "OK",
-        "weight": 5.891417576187772,
-        "contribution_6m": -1.3262393729490116,
-        "contribution_1m": -0.9050739669964488,
-        "purchase_contribution": 0.1079701319023575
+        "weight": 5.881407993108256,
+        "contribution_6m": -1.3152342631886873,
+        "contribution_1m": -0.9118669813467076,
+        "purchase_contribution": 0.09776343941306606
       },
       {
         "instrument_id": "SPY",
@@ -155,17 +155,17 @@
         "purchase_amount_eur": 41000.0,
         "price": 724.3599853515625,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 56657.26136621797,
-        "return_12m": 14.719505771853436,
-        "return_6m": 4.425797832214484,
-        "return_1m": -1.2835993590992412,
-        "purchase_return": 38.188442356629196,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 56635.1007879918,
+        "return_12m": 14.785698117681667,
+        "return_6m": 4.745376036600213,
+        "return_1m": -1.3222106944489664,
+        "purchase_return": 38.134392165833674,
         "data_status": "OK",
-        "weight": 19.865720332552847,
-        "contribution_6m": 0.8792166198319159,
-        "contribution_1m": -0.254996258869096,
-        "purchase_contribution": 7.58640915792611
+        "weight": 19.857443835316516,
+        "contribution_6m": 0.9423103812424561,
+        "contribution_1m": -0.262557246034752,
+        "purchase_contribution": 7.572515506269763
       },
       {
         "instrument_id": "QQQ",
@@ -183,17 +183,17 @@
         "purchase_amount_eur": 23000.0,
         "price": 649.72998046875,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 35872.88939719754,
-        "return_12m": 12.003810240917634,
-        "return_6m": -3.5861910834401933,
-        "return_1m": -1.8951787214283589,
-        "purchase_return": 55.9690843356415,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 35858.85829240151,
+        "return_12m": 11.833778383706628,
+        "return_6m": -2.452499397631458,
+        "return_1m": -1.9335508473286134,
+        "purchase_return": 55.90807953218049,
         "data_status": "OK",
-        "weight": 12.578101572523948,
-        "contribution_6m": -0.4510747570599046,
-        "contribution_1m": -0.23837750456211965,
-        "purchase_contribution": 7.039848276948578
+        "weight": 12.572861257994166,
+        "contribution_6m": -0.30834934661734587,
+        "contribution_1m": -0.24310266538739717,
+        "purchase_contribution": 7.029245271590087
       },
       {
         "instrument_id": "AGG",
@@ -211,17 +211,17 @@
         "purchase_amount_eur": 22000.0,
         "price": 95.55999755859375,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 21983.576038405143,
-        "return_12m": 6.372828079385839,
-        "return_6m": 5.022198525363097,
-        "return_1m": 1.4938971683906344,
-        "purchase_return": -0.07465437088571836,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 21974.977515554892,
+        "return_12m": 6.438270587970729,
+        "return_6m": 4.820827271438843,
+        "return_1m": 1.4541994598632035,
+        "purchase_return": -0.1137385656595824,
         "data_status": "OK",
-        "weight": 7.708095360725673,
-        "contribution_6m": 0.38711585153994604,
-        "contribution_1m": 0.11515101833073067,
-        "purchase_contribution": -0.0057544300988209935
+        "weight": 7.704883998193507,
+        "contribution_6m": 0.3714391490176401,
+        "contribution_1m": 0.11204438148481638,
+        "purchase_contribution": -0.00876342454527998
       },
       {
         "instrument_id": "GLD",
@@ -239,17 +239,17 @@
         "purchase_amount_eur": 17000.0,
         "price": 344.6099853515625,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 30125.458391010776,
-        "return_12m": -4.228309972717037,
-        "return_6m": -8.02397616053332,
-        "return_1m": -6.860745709842675,
-        "purchase_return": 77.20857877065161,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 30113.675301585437,
+        "return_12m": -4.745093249622845,
+        "return_6m": -6.485619455854796,
+        "return_1m": -6.897175633930996,
+        "purchase_return": 77.13926647991434,
         "data_status": "OK",
-        "weight": 10.56288138280212,
-        "contribution_6m": -0.8475630840214543,
-        "contribution_1m": -0.7246924313063671,
-        "purchase_contribution": 8.155450592891269
+        "weight": 10.5584806534498,
+        "contribution_6m": -0.6847828755028049,
+        "contribution_1m": -0.7282369549430578,
+        "purchase_contribution": 8.144734527494842
       },
       {
         "instrument_id": "BTC_EUR",
@@ -265,19 +265,19 @@
         "purchase_date": "2025-03-01",
         "quantity": 0.42,
         "purchase_amount_eur": 21000.0,
-        "price": 43689.078125,
-        "latest_date": "2026-12-08",
+        "price": 43977.2109375,
+        "latest_date": "2026-12-09",
         "fx_to_eur": 1.0,
-        "current_value_eur": 18349.4128125,
-        "return_12m": -43.89413229269671,
-        "return_6m": -20.171983762323244,
-        "return_1m": -34.70292656236171,
-        "purchase_return": -12.621843750000005,
+        "current_value_eur": 18470.42859375,
+        "return_12m": -44.831409468589946,
+        "return_6m": -17.707663746396573,
+        "return_1m": -34.392107961328634,
+        "purchase_return": -12.045578125,
         "data_status": "OK",
-        "weight": 6.433849685100301,
-        "contribution_6m": -1.297835113770718,
-        "contribution_1m": -2.232734131353098,
-        "purchase_contribution": -0.8120704543632274
+        "weight": 6.47611628321462,
+        "contribution_6m": -1.1467688952572803,
+        "contribution_1m": -2.227272903824355,
+        "purchase_contribution": -0.7800856463604633
       },
       {
         "instrument_id": "ETH_EUR",
@@ -293,19 +293,19 @@
         "purchase_date": "2025-01-01",
         "quantity": 4.5,
         "purchase_amount_eur": 10500.0,
-        "price": 1320.530029296875,
-        "latest_date": "2026-12-08",
+        "price": 1322.719970703125,
+        "latest_date": "2026-12-09",
         "fx_to_eur": 1.0,
-        "current_value_eur": 5942.3851318359375,
-        "return_12m": -50.81564114135837,
-        "return_6m": -9.932014701909175,
-        "return_1m": -30.59641515369085,
-        "purchase_return": -43.405855887276786,
+        "current_value_eur": 5952.2398681640625,
+        "return_12m": -53.68847666567624,
+        "return_6m": -6.835000776824806,
+        "return_1m": -30.359356482350307,
+        "purchase_return": -43.312001255580356,
         "data_status": "OK",
-        "weight": 2.083576902426145,
-        "contribution_6m": -0.20694116427454848,
-        "contribution_1m": -0.6374998391127153,
-        "purchase_contribution": -0.9043943875676781
+        "weight": 2.08697905065723,
+        "contribution_6m": -0.1426450343245926,
+        "contribution_1m": -0.6335934097009985,
+        "purchase_contribution": -0.9039123926243583
       }
     ],
     "pac": [
@@ -325,17 +325,17 @@
         "purchase_amount_eur": 41000.0,
         "price": 724.3599853515625,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 56657.26136621797,
-        "return_12m": 14.719505771853436,
-        "return_6m": 4.425797832214484,
-        "return_1m": -1.2835993590992412,
-        "purchase_return": 38.188442356629196,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 56635.1007879918,
+        "return_12m": 14.785698117681667,
+        "return_6m": 4.745376036600213,
+        "return_1m": -1.3222106944489664,
+        "purchase_return": 38.134392165833674,
         "data_status": "OK",
-        "weight": 19.865720332552847,
-        "contribution_6m": 0.8792166198319159,
-        "contribution_1m": -0.254996258869096,
-        "purchase_contribution": 7.58640915792611
+        "weight": 19.857443835316516,
+        "contribution_6m": 0.9423103812424561,
+        "contribution_1m": -0.262557246034752,
+        "purchase_contribution": 7.572515506269763
       },
       {
         "instrument_id": "QQQ",
@@ -353,17 +353,17 @@
         "purchase_amount_eur": 23000.0,
         "price": 649.72998046875,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 35872.88939719754,
-        "return_12m": 12.003810240917634,
-        "return_6m": -3.5861910834401933,
-        "return_1m": -1.8951787214283589,
-        "purchase_return": 55.9690843356415,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 35858.85829240151,
+        "return_12m": 11.833778383706628,
+        "return_6m": -2.452499397631458,
+        "return_1m": -1.9335508473286134,
+        "purchase_return": 55.90807953218049,
         "data_status": "OK",
-        "weight": 12.578101572523948,
-        "contribution_6m": -0.4510747570599046,
-        "contribution_1m": -0.23837750456211965,
-        "purchase_contribution": 7.039848276948578
+        "weight": 12.572861257994166,
+        "contribution_6m": -0.30834934661734587,
+        "contribution_1m": -0.24310266538739717,
+        "purchase_contribution": 7.029245271590087
       },
       {
         "instrument_id": "ETH_EUR",
@@ -379,19 +379,19 @@
         "purchase_date": "2025-01-01",
         "quantity": 4.5,
         "purchase_amount_eur": 10500.0,
-        "price": 1320.530029296875,
-        "latest_date": "2026-12-08",
+        "price": 1322.719970703125,
+        "latest_date": "2026-12-09",
         "fx_to_eur": 1.0,
-        "current_value_eur": 5942.3851318359375,
-        "return_12m": -50.81564114135837,
-        "return_6m": -9.932014701909175,
-        "return_1m": -30.59641515369085,
-        "purchase_return": -43.405855887276786,
+        "current_value_eur": 5952.2398681640625,
+        "return_12m": -53.68847666567624,
+        "return_6m": -6.835000776824806,
+        "return_1m": -30.359356482350307,
+        "purchase_return": -43.312001255580356,
         "data_status": "OK",
-        "weight": 2.083576902426145,
-        "contribution_6m": -0.20694116427454848,
-        "contribution_1m": -0.6374998391127153,
-        "purchase_contribution": -0.9043943875676781
+        "weight": 2.08697905065723,
+        "contribution_6m": -0.1426450343245926,
+        "contribution_1m": -0.6335934097009985,
+        "purchase_contribution": -0.9039123926243583
       }
     ],
     "pic": [
@@ -411,17 +411,17 @@
         "purchase_amount_eur": 25000.0,
         "price": 354.04998779296875,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 47240.53281287519,
-        "return_12m": 36.94480560860818,
-        "return_6m": 24.69712272044864,
-        "return_1m": 3.6387284017982857,
-        "purchase_return": 88.96213125150076,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 47222.05543684958,
+        "return_12m": 37.25627739766182,
+        "return_6m": 29.428785587343988,
+        "return_1m": 3.598191776966342,
+        "purchase_return": 88.88822174739832,
         "data_status": "OK",
-        "weight": 16.563935329583863,
-        "contribution_6m": 4.0908154356830755,
-        "contribution_1m": 0.6027166192930685,
-        "purchase_contribution": 14.735629888318101
+        "weight": 16.557034428801856,
+        "contribution_6m": 4.872534161674823,
+        "contribution_1m": 0.5957538513266345,
+        "purchase_contribution": 14.717253477866478
       },
       {
         "instrument_id": "MSFT",
@@ -439,17 +439,17 @@
         "purchase_amount_eur": 24000.0,
         "price": 476.8800048828125,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 30717.74667836615,
-        "return_12m": 4.890983962974382,
-        "return_6m": 23.2745817407473,
-        "return_1m": -10.100273134720815,
-        "purchase_return": 27.990611159858968,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 30705.731924885615,
+        "return_12m": 4.647812527278061,
+        "return_6m": 25.83465672033427,
+        "return_1m": -10.13543596966322,
+        "purchase_return": 27.9405496870234,
         "data_status": "OK",
-        "weight": 10.77055526588649,
-        "contribution_6m": 2.506801689291114,
-        "contribution_1m": -1.0878554999805912,
-        "purchase_contribution": 3.014744244232001
+        "weight": 10.766068015014154,
+        "contribution_6m": 2.781376713956613,
+        "contribution_1m": -1.0911879301121516,
+        "purchase_contribution": 3.0080985830737634
       },
       {
         "instrument_id": "NVDA",
@@ -467,17 +467,17 @@
         "purchase_amount_eur": 18000.0,
         "price": 129.86000061035156,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 21509.489691337418,
-        "return_12m": -24.739579758338003,
-        "return_6m": -33.8256634022912,
-        "return_1m": -25.32618328335402,
-        "purchase_return": 19.497164951874545,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 21501.076599751,
+        "return_12m": -24.525218077284215,
+        "return_6m": -33.67493735682688,
+        "return_1m": -25.355390747973583,
+        "purchase_return": 19.450425554172224,
         "data_status": "OK",
-        "weight": 7.541866592210847,
-        "contribution_6m": -2.551086407731091,
-        "contribution_1m": -1.910066956129365,
-        "purchase_contribution": 1.4704501699336683
+        "weight": 7.538724484249884,
+        "contribution_6m": -2.538660747574919,
+        "contribution_1m": -1.9114730503947144,
+        "purchase_contribution": 1.4663139935431777
       },
       {
         "instrument_id": "BABA",
@@ -493,19 +493,19 @@
         "purchase_date": "2025-04-18",
         "quantity": 210.0,
         "purchase_amount_eur": 16500.0,
-        "price": 86.94999694824219,
-        "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 16802.39024026908,
-        "return_12m": -40.5613173573791,
-        "return_6m": -22.51137957542634,
-        "return_1m": -15.362583882266678,
-        "purchase_return": 1.8326681228429065,
+        "price": 86.44000244140625,
+        "latest_date": "2026-12-07",
+        "fx_to_eur": 0.9240800132719469,
+        "current_value_eur": 16774.27050668918,
+        "return_12m": -39.828858458951814,
+        "return_6m": -22.362574824427394,
+        "return_1m": -15.504229300453554,
+        "purchase_return": 1.6622454950859344,
         "data_status": "OK",
-        "weight": 5.891417576187772,
-        "contribution_6m": -1.3262393729490116,
-        "contribution_1m": -0.9050739669964488,
-        "purchase_contribution": 0.1079701319023575
+        "weight": 5.881407993108256,
+        "contribution_6m": -1.3152342631886873,
+        "contribution_1m": -0.9118669813467076,
+        "purchase_contribution": 0.09776343941306606
       },
       {
         "instrument_id": "AGG",
@@ -523,17 +523,17 @@
         "purchase_amount_eur": 22000.0,
         "price": 95.55999755859375,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 21983.576038405143,
-        "return_12m": 6.372828079385839,
-        "return_6m": 5.022198525363097,
-        "return_1m": 1.4938971683906344,
-        "purchase_return": -0.07465437088571836,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 21974.977515554892,
+        "return_12m": 6.438270587970729,
+        "return_6m": 4.820827271438843,
+        "return_1m": 1.4541994598632035,
+        "purchase_return": -0.1137385656595824,
         "data_status": "OK",
-        "weight": 7.708095360725673,
-        "contribution_6m": 0.38711585153994604,
-        "contribution_1m": 0.11515101833073067,
-        "purchase_contribution": -0.0057544300988209935
+        "weight": 7.704883998193507,
+        "contribution_6m": 0.3714391490176401,
+        "contribution_1m": 0.11204438148481638,
+        "purchase_contribution": -0.00876342454527998
       },
       {
         "instrument_id": "GLD",
@@ -551,17 +551,17 @@
         "purchase_amount_eur": 17000.0,
         "price": 344.6099853515625,
         "latest_date": "2026-12-08",
-        "fx_to_eur": 0.9201999414001931,
-        "current_value_eur": 30125.458391010776,
-        "return_12m": -4.228309972717037,
-        "return_6m": -8.02397616053332,
-        "return_1m": -6.860745709842675,
-        "purchase_return": 77.20857877065161,
+        "fx_to_eur": 0.9198400199657047,
+        "current_value_eur": 30113.675301585437,
+        "return_12m": -4.745093249622845,
+        "return_6m": -6.485619455854796,
+        "return_1m": -6.897175633930996,
+        "purchase_return": 77.13926647991434,
         "data_status": "OK",
-        "weight": 10.56288138280212,
-        "contribution_6m": -0.8475630840214543,
-        "contribution_1m": -0.7246924313063671,
-        "purchase_contribution": 8.155450592891269
+        "weight": 10.5584806534498,
+        "contribution_6m": -0.6847828755028049,
+        "contribution_1m": -0.7282369549430578,
+        "purchase_contribution": 8.144734527494842
       },
       {
         "instrument_id": "BTC_EUR",
@@ -577,41 +577,41 @@
         "purchase_date": "2025-03-01",
         "quantity": 0.42,
         "purchase_amount_eur": 21000.0,
-        "price": 43689.078125,
-        "latest_date": "2026-12-08",
+        "price": 43977.2109375,
+        "latest_date": "2026-12-09",
         "fx_to_eur": 1.0,
-        "current_value_eur": 18349.4128125,
-        "return_12m": -43.89413229269671,
-        "return_6m": -20.171983762323244,
-        "return_1m": -34.70292656236171,
-        "purchase_return": -12.621843750000005,
+        "current_value_eur": 18470.42859375,
+        "return_12m": -44.831409468589946,
+        "return_6m": -17.707663746396573,
+        "return_1m": -34.392107961328634,
+        "purchase_return": -12.045578125,
         "data_status": "OK",
-        "weight": 6.433849685100301,
-        "contribution_6m": -1.297835113770718,
-        "contribution_1m": -2.232734131353098,
-        "purchase_contribution": -0.8120704543632274
+        "weight": 6.47611628321462,
+        "contribution_6m": -1.1467688952572803,
+        "contribution_1m": -2.227272903824355,
+        "purchase_contribution": -0.7800856463604633
       }
     ],
     "asset_allocation": {
-      "Equity": 40.76777476386898,
-      "ETF Equity": 32.443821905076796,
-      "ETF Commodity": 10.56288138280212,
-      "Crypto": 8.517426587526446,
-      "ETF Bond": 7.708095360725673
+      "Equity": 40.74323492117415,
+      "ETF Equity": 32.43030509331068,
+      "ETF Commodity": 10.5584806534498,
+      "Crypto": 8.56309533387185,
+      "ETF Bond": 7.704883998193507
     },
     "sector_allocation": {
-      "Information Technology": 27.334490595470356,
-      "Broad Equity": 19.865720332552847,
-      "Technology": 12.578101572523948,
-      "Gold": 10.56288138280212,
-      "Crypto": 8.517426587526446,
-      "Aggregate Bonds": 7.708095360725673,
-      "Semiconductors": 7.541866592210847,
-      "Consumer Discretionary": 5.891417576187772
+      "Information Technology": 27.323102443816005,
+      "Broad Equity": 19.857443835316516,
+      "Technology": 12.572861257994166,
+      "Gold": 10.5584806534498,
+      "Crypto": 8.56309533387185,
+      "Aggregate Bonds": 7.704883998193507,
+      "Semiconductors": 7.538724484249884,
+      "Consumer Discretionary": 5.881407993108256
     },
     "currency_exposure": {
-      "USD": 91.48257341247357,
-      "EUR": 8.517426587526446
+      "USD": 91.43690466612814,
+      "EUR": 8.56309533387185
     },
     "equity_curve": [
       {
@@ -636,11 +636,11 @@
       },
       {
         "date": "2025-01-06",
-        "value": 540.2178
+        "value": 540.2177
       },
       {
         "date": "2025-01-07",
-        "value": 524.0242
+        "value": 524.0243
       },
       {
         "date": "2025-01-08",
@@ -660,7 +660,7 @@
       },
       {
         "date": "2025-01-12",
-        "value": 519.4051
+        "value": 519.405
       },
       {
         "date": "2025-01-13",
@@ -680,11 +680,11 @@
       },
       {
         "date": "2025-01-17",
-        "value": 534.6388
+        "value": 534.6389
       },
       {
         "date": "2025-01-18",
-        "value": 533.5483
+        "value": 533.5484
       },
       {
         "date": "2025-01-19",
@@ -700,7 +700,7 @@
       },
       {
         "date": "2025-01-22",
-        "value": 534.1446
+        "value": 534.1445
       },
       {
         "date": "2025-01-23",
@@ -708,7 +708,7 @@
       },
       {
         "date": "2025-01-24",
-        "value": 533.4807
+        "value": 533.4808
       },
       {
         "date": "2025-01-25",
@@ -720,7 +720,7 @@
       },
       {
         "date": "2025-01-27",
-        "value": 518.8555
+        "value": 518.8554
       },
       {
         "date": "2025-01-28",
@@ -788,7 +788,7 @@
       },
       {
         "date": "2025-02-13",
-        "value": 536.9751
+        "value": 536.9752
       },
       {
         "date": "2025-02-14",
@@ -800,7 +800,7 @@
       },
       {
         "date": "2025-02-16",
-        "value": 536.6527
+        "value": 536.6528
       },
       {
         "date": "2025-02-17",
@@ -824,7 +824,7 @@
       },
       {
         "date": "2025-02-22",
-        "value": 540.4477
+        "value": 540.4476
       },
       {
         "date": "2025-02-23",
@@ -856,7 +856,7 @@
       },
       {
         "date": "2025-03-02",
-        "value": 528.3703
+        "value": 528.3702
       },
       {
         "date": "2025-03-03",
@@ -872,7 +872,7 @@
       },
       {
         "date": "2025-03-06",
-        "value": 495.2792
+        "value": 495.2793
       },
       {
         "date": "2025-03-07",
@@ -1172,7 +1172,7 @@
       },
       {
         "date": "2025-05-20",
-        "value": 504.1062
+        "value": 504.1063
       },
       {
         "date": "2025-05-21",
@@ -1300,7 +1300,7 @@
       },
       {
         "date": "2025-06-21",
-        "value": 490.1234
+        "value": 490.1235
       },
       {
         "date": "2025-06-22",
@@ -1340,7 +1340,7 @@
       },
       {
         "date": "2025-07-01",
-        "value": 493.0566
+        "value": 493.0567
       },
       {
         "date": "2025-07-02",
@@ -1364,7 +1364,7 @@
       },
       {
         "date": "2025-07-07",
-        "value": 497.1288
+        "value": 497.1289
       },
       {
         "date": "2025-07-08",
@@ -1376,7 +1376,7 @@
       },
       {
         "date": "2025-07-10",
-        "value": 511.1074
+        "value": 511.1073
       },
       {
         "date": "2025-07-11",
@@ -1432,7 +1432,7 @@
       },
       {
         "date": "2025-07-24",
-        "value": 527.8234
+        "value": 527.8235
       },
       {
         "date": "2025-07-25",
@@ -1448,7 +1448,7 @@
       },
       {
         "date": "2025-07-28",
-        "value": 531.5432
+        "value": 531.5431
       },
       {
         "date": "2025-07-29",
@@ -1464,7 +1464,7 @@
       },
       {
         "date": "2025-08-01",
-        "value": 531.9662
+        "value": 531.9661
       },
       {
         "date": "2025-08-02",
@@ -1496,7 +1496,7 @@
       },
       {
         "date": "2025-08-09",
-        "value": 544.4183
+        "value": 544.4182
       },
       {
         "date": "2025-08-10",
@@ -1536,7 +1536,7 @@
       },
       {
         "date": "2025-08-19",
-        "value": 536.3854
+        "value": 536.3853
       },
       {
         "date": "2025-08-20",
@@ -1560,7 +1560,7 @@
       },
       {
         "date": "2025-08-25",
-        "value": 538.0654
+        "value": 538.0653
       },
       {
         "date": "2025-08-26",
@@ -1676,7 +1676,7 @@
       },
       {
         "date": "2025-09-23",
-        "value": 563.9305
+        "value": 563.9304
       },
       {
         "date": "2025-09-24",
@@ -1732,7 +1732,7 @@
       },
       {
         "date": "2025-10-07",
-        "value": 592.1425
+        "value": 592.1424
       },
       {
         "date": "2025-10-08",
@@ -1784,7 +1784,7 @@
       },
       {
         "date": "2025-10-20",
-        "value": 587.7864
+        "value": 587.7863
       },
       {
         "date": "2025-10-21",
@@ -1792,7 +1792,7 @@
       },
       {
         "date": "2025-10-22",
-        "value": 578.4688
+        "value": 578.4687
       },
       {
         "date": "2025-10-23",
@@ -1800,7 +1800,7 @@
       },
       {
         "date": "2025-10-24",
-        "value": 589.3359
+        "value": 589.336
       },
       {
         "date": "2025-10-25",
@@ -1876,7 +1876,7 @@
       },
       {
         "date": "2025-11-12",
-        "value": 580.7237
+        "value": 580.7236
       },
       {
         "date": "2025-11-13",
@@ -1904,7 +1904,7 @@
       },
       {
         "date": "2025-11-19",
-        "value": 559.0916
+        "value": 559.0917
       },
       {
         "date": "2025-11-20",
@@ -1916,7 +1916,7 @@
       },
       {
         "date": "2025-11-22",
-        "value": 547.9589
+        "value": 547.959
       },
       {
         "date": "2025-11-23",
@@ -2036,7 +2036,7 @@
       },
       {
         "date": "2025-12-22",
-        "value": 557.6175
+        "value": 557.6174
       },
       {
         "date": "2025-12-23",
@@ -2064,7 +2064,7 @@
       },
       {
         "date": "2025-12-29",
-        "value": 554.1073
+        "value": 554.1074
       },
       {
         "date": "2025-12-30",
@@ -2156,7 +2156,7 @@
       },
       {
         "date": "2026-01-21",
-        "value": 558.9769
+        "value": 558.9768
       },
       {
         "date": "2026-01-22",
@@ -2200,7 +2200,7 @@
       },
       {
         "date": "2026-02-01",
-        "value": 540.225
+        "value": 540.2249
       },
       {
         "date": "2026-02-02",
@@ -2248,7 +2248,7 @@
       },
       {
         "date": "2026-02-13",
-        "value": 525.8575
+        "value": 525.8574
       },
       {
         "date": "2026-02-14",
@@ -2368,7 +2368,7 @@
       },
       {
         "date": "2026-03-15",
-        "value": 531.8365
+        "value": 531.8366
       },
       {
         "date": "2026-03-16",
@@ -2392,7 +2392,7 @@
       },
       {
         "date": "2026-03-21",
-        "value": 506.1973
+        "value": 506.1972
       },
       {
         "date": "2026-03-22",
@@ -2428,11 +2428,11 @@
       },
       {
         "date": "2026-03-30",
-        "value": 498.8635
+        "value": 498.8634
       },
       {
         "date": "2026-03-31",
-        "value": 515.026
+        "value": 515.0259
       },
       {
         "date": "2026-04-01",
@@ -2524,19 +2524,19 @@
       },
       {
         "date": "2026-04-23",
-        "value": 547.9486
+        "value": 547.9485
       },
       {
         "date": "2026-04-24",
-        "value": 554.6437
+        "value": 554.6436
       },
       {
         "date": "2026-04-25",
-        "value": 554.771
+        "value": 554.7709
       },
       {
         "date": "2026-04-26",
-        "value": 555.9523
+        "value": 555.9522
       },
       {
         "date": "2026-04-27",
@@ -2544,7 +2544,7 @@
       },
       {
         "date": "2026-04-28",
-        "value": 549.5519
+        "value": 549.552
       },
       {
         "date": "2026-04-29",
@@ -2612,7 +2612,7 @@
       },
       {
         "date": "2026-05-15",
-        "value": 571.9213
+        "value": 571.9214
       },
       {
         "date": "2026-05-16",
@@ -2676,7 +2676,7 @@
       },
       {
         "date": "2026-05-31",
-        "value": 571.5695
+        "value": 571.5696
       },
       {
         "date": "2026-06-01",
@@ -2852,7 +2852,7 @@
       },
       {
         "date": "2026-07-14",
-        "value": 558.1596
+        "value": 558.1597
       },
       {
         "date": "2026-07-15",
@@ -3440,7 +3440,11 @@
       },
       {
         "date": "2026-12-08",
-        "value": 539.2207
+        "value": 538.9686
+      },
+      {
+        "date": "2026-12-09",
+        "value": 539.2344
       }
     ],
     "errors": [],
